@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 640" preserveAspectRatio="xMidYMid slice" role="img" aria-label="AuraSkin cleanser, serum, moisturizer and SPF arranged on a cream pedestal">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4eadb"/><stop offset="1" stop-color="#e6d6bf"/></linearGradient>
+<linearGradient id="glass" x1="0" x2="1"><stop offset="0" stop-color="#fffdf9"/><stop offset=".55" stop-color="#f1e9dc"/><stop offset="1" stop-color="#ddcfb8"/></linearGradient>
+<linearGradient id="amb" x1="0" x2="1"><stop offset="0" stop-color="#e3c68f"/><stop offset=".55" stop-color="#c9a063"/><stop offset="1" stop-color="#a97f46"/></linearGradient>
+<linearGradient id="sage" x1="0" x2="1"><stop offset="0" stop-color="#9aa88a"/><stop offset="1" stop-color="#6f7d62"/></linearGradient>
+<linearGradient id="cap" x1="0" x2="1"><stop offset="0" stop-color="#6b5441"/><stop offset="1" stop-color="#3d322a"/></linearGradient></defs>
+<rect width="600" height="640" fill="url(#bg)"/>
+<circle cx="470" cy="150" r="170" fill="#fff" opacity=".35"/><circle cx="120" cy="520" r="120" fill="#fff" opacity=".2"/>
+<path d="M60 560 q-30 -120 30 -220 q40 120 -30 220z" fill="#9aa88a" opacity=".55"/><path d="M100 560 q10 -110 70 -170 q10 100 -70 170z" fill="#7d8b6f" opacity=".5"/>
+<rect x="70" y="520" width="460" height="130" rx="20" fill="#fffdf9"/><rect x="70" y="520" width="460" height="14" fill="#efe6d8"/>
+<ellipse cx="300" cy="532" rx="220" ry="12" fill="#3d322a" opacity=".12"/>
+<!-- cleanser -->
+<g><rect x="105" y="350" width="90" height="170" rx="20" fill="url(#glass)" stroke="#d9cbb6"/><rect x="105" y="415" width="90" height="85" fill="#cfe0cf" opacity=".6"/><rect x="132" y="312" width="36" height="42" rx="7" fill="url(#cap)"/><rect x="146" y="290" width="8" height="26" fill="#3d322a"/><path d="M150 290 h40 a5 5 0 0 1 5 5 v5 h-45z" fill="url(#cap)"/><rect x="123" y="430" width="54" height="38" rx="4" fill="#fffdf9" opacity=".92"/><rect x="130" y="439" width="40" height="4" fill="#8a6f55"/></g>
+<!-- serum -->
+<g><rect x="225" y="380" width="80" height="140" rx="16" fill="url(#amb)"/><rect x="237" y="388" width="8" height="112" rx="4" fill="#fff" opacity=".28"/><rect x="246" y="352" width="40" height="30" rx="6" fill="url(#cap)"/><path d="M248 352 q18 -70 36 0z" fill="url(#cap)"/><rect x="240" y="430" width="50" height="44" rx="4" fill="#fffdf9" opacity=".92"/><rect x="247" y="439" width="36" height="4" fill="#8a6f55"/></g>
+<!-- moisturizer -->
+<g><rect x="330" y="440" width="120" height="80" rx="16" fill="url(#glass)" stroke="#d9cbb6"/><rect x="326" y="405" width="128" height="42" rx="12" fill="url(#sage)"/><rect x="326" y="405" width="128" height="9" rx="4" fill="#fff" opacity=".25"/><rect x="358" y="458" width="64" height="38" rx="4" fill="#fffdf9" opacity=".92"/><rect x="366" y="467" width="48" height="4" fill="#8a6f55"/></g>
+<!-- spf -->
+<g transform="rotate(7 490 500)"><path d="M462 400 h56 l8 106 q1 14 -36 14 q-37 0 -36 -14z" fill="url(#sage)"/><rect x="466" y="508" width="48" height="16" rx="5" fill="url(#cap)"/><path d="M462 400 h56 v12 h-56z" fill="#5f6d53"/><circle cx="490" cy="450" r="9" fill="#e9b94f"/></g>
+</svg>

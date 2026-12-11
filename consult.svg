@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" role="img" aria-label="Illustration of a virtual skin consultation on a laptop">
+<defs><linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3e9d8"/><stop offset="1" stop-color="#e3d3ba"/></linearGradient><linearGradient id="s" x1="0" x2="1"><stop offset="0" stop-color="#9aa88a"/><stop offset="1" stop-color="#6f7d62"/></linearGradient></defs>
+<rect width="600" height="480" rx="28" fill="url(#b)"/>
+<circle cx="500" cy="90" r="110" fill="#fffdf9" opacity=".35"/>
+<path d="M60 480 C40 380 70 300 130 260 C150 340 130 420 60 480Z" fill="url(#s)" opacity=".6"/>
+<rect x="120" y="90" width="360" height="230" rx="16" fill="#3d322a"/><rect x="132" y="102" width="336" height="206" rx="8" fill="#fffdf9"/>
+<rect x="132" y="102" width="336" height="206" rx="8" fill="#f6efe2"/>
+<circle cx="300" cy="185" r="46" fill="#e8c7a6"/><path d="M252 180 C250 130 350 130 348 180 C335 150 265 150 252 180Z" fill="#6b5441"/>
+<path d="M232 308 C236 250 364 250 368 308Z" fill="#9aa88a"/>
+<circle cx="285" cy="192" r="3" fill="#3d322a"/><circle cx="315" cy="192" r="3" fill="#3d322a"/><path d="M288 208 q12 9 24 0" stroke="#3d322a" stroke-width="3" fill="none" stroke-linecap="round"/>
+<rect x="150" y="116" width="86" height="26" rx="13" fill="#fffdf9"/><rect x="162" y="126" width="62" height="6" rx="3" fill="#b9a98f"/>
+<rect x="364" y="270" width="88" height="26" rx="13" fill="#fffdf9"/><rect x="376" y="280" width="52" height="6" rx="3" fill="#8a6f55"/>
+<path d="M90 330 h420 l-20 24 h-380z" fill="#d9cbb6"/>
+<rect x="440" y="360" width="46" height="70" rx="10" fill="#fffdf9" stroke="#d9cbb6"/><rect x="450" y="348" width="26" height="16" rx="4" fill="#3d322a"/>
+<rect x="100" y="372" width="60" height="58" rx="10" fill="#fffdf9" stroke="#d9cbb6"/><rect x="96" y="356" width="68" height="22" rx="8" fill="#6f7d62"/>
+</svg>

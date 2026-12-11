@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Soft botanical leaves on a warm sand background">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e9dcc6"/><stop offset=".6" stop-color="#d8cfb4"/><stop offset="1" stop-color="#a9b497"/></linearGradient></defs>
+<rect width="1200" height="420" fill="url(#g)"/>
+<circle cx="980" cy="110" r="150" fill="#fffdf9" opacity=".3"/><circle cx="220" cy="360" r="120" fill="#fffdf9" opacity=".22"/>
+<g fill="#6f7d62"><path d="M1010 420 C960 300 990 190 1090 130 C1130 250 1100 350 1010 420Z" opacity=".75"/><path d="M1080 420 C1070 330 1120 260 1200 240 C1200 330 1160 390 1080 420Z" opacity=".6"/><path d="M900 420 C880 340 900 270 960 230 C990 310 970 380 900 420Z" opacity=".5"/></g>
+<g fill="#8a6f55"><path d="M120 0 C150 80 120 150 50 200 C20 120 50 50 120 0Z" opacity=".35"/><path d="M230 0 C250 60 230 110 180 150 C160 90 180 40 230 0Z" opacity=".28"/></g>
+<g fill="#fffdf9" opacity=".7"><circle cx="640" cy="90" r="5"/><circle cx="700" cy="150" r="3"/><circle cx="560" cy="170" r="4"/><circle cx="760" cy="60" r="3"/></g>
+</svg>
